@@ -68,14 +68,14 @@ function ContactFormInner() {
         </p>
         <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
           <a
-            href={`https://wa.me/919079212937?text=${encodeURIComponent(
+            href={`https://wa.me/919887005885?text=${encodeURIComponent(
               `Hello CRAFTTECH GLOBAL, I just submitted an inquiry on your website regarding "${formData.subject}". My name is ${formData.name}.`
             )}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#25D366] text-white text-xs font-semibold px-5 py-2.5 rounded-full hover:bg-[#20ba59] transition-all shadow-xs"
           >
-            <span>Chat on WhatsApp (+91 90792 12937)</span>
+            <span>Chat on WhatsApp (+91 98870 05885)</span>
           </a>
           <button
             onClick={() => {
@@ -256,11 +256,11 @@ export default function ContactPage() {
                 <div>
                   <strong className="block text-[#1A1A1A]">Phone & WhatsApp:</strong>
                   <div className="space-y-0.5">
-                    <a href="tel:+919079212937" className="hover:text-[#7A0D2E] underline block">
-                      +91 90792 12937
+                    <a href="tel:+919887005885" className="hover:text-[#7A0D2E] underline block">
+                      +91 98870 05885
                     </a>
                     <a
-                      href="https://wa.me/919079212937"
+                      href="https://wa.me/919887005885"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-[#25D366] font-semibold hover:underline inline-flex items-center gap-1"

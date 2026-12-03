@@ -333,8 +333,8 @@ export default function AboutPage() {
                     <strong className="block text-sm text-[#1A1A1A] font-serif mb-0.5">
                       Client Services & Trade Liaison:
                     </strong>
-                    <p>Phone: <a href="tel:+919079212937" className="hover:text-[#7A0D2E] underline">+91 90792 12937</a></p>
-                    <p>WhatsApp: <a href="https://wa.me/919079212937" target="_blank" rel="noreferrer" className="hover:text-[#7A0D2E] underline text-[#25D366] font-semibold">+91 90792 12937</a></p>
+                    <p>Phone: <a href="tel:+919887005885" className="hover:text-[#7A0D2E] underline">+91 98870 05885</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/919887005885" target="_blank" rel="noreferrer" className="hover:text-[#7A0D2E] underline text-[#25D366] font-semibold">+91 98870 05885</a></p>
                   </div>
                 </div>
 

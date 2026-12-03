@@ -420,11 +420,11 @@ export default function ServicesPage() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="tel:+919079212937"
+              href="tel:+919887005885"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 text-white text-xs sm:text-sm font-semibold py-3.5 px-8 rounded-full hover:bg-white/20 transition-all border border-[#D4A437]/50 uppercase tracking-wider"
             >
               <Phone className="w-4 h-4 text-[#D4A437]" />
-              <span>Call Us: +91 90792 12937</span>
+              <span>Call Us: +91 98870 05885</span>
             </a>
           </div>
         </div>
