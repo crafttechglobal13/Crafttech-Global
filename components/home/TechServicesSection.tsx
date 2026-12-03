@@ -107,14 +107,22 @@ export default function TechServicesSection() {
           })}
         </div>
 
-        {/* Bottom CTA Row: Dual Conversion Buttons */}
-        <div className="relative z-10 mt-12 pt-10 border-t border-[#D4A437]/30 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
+        {/* Bottom CTA Row: Conversion Buttons */}
+        <div className="relative z-10 mt-12 pt-10 border-t border-[#D4A437]/30 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 text-center">
           <Link
             href="/services"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#0D2D5B] text-white text-xs sm:text-sm font-semibold py-3.5 px-8 rounded-full hover:bg-[#0A244A] border border-[#D4A437]/40 transition-all shadow-md active:scale-95 uppercase tracking-wider"
           >
             <span>Explore Our Services</span>
             <ArrowRight className="w-4 h-4 text-[#D4A437]" />
+          </Link>
+
+          <Link
+            href="/services#portfolio"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white text-[#0D2D5B] text-xs sm:text-sm font-semibold py-3.5 px-8 rounded-full hover:bg-[#FAF5EE] border-2 border-[#D4A437]/70 transition-all shadow-sm active:scale-95 uppercase tracking-wider"
+          >
+            <span>View Tech Portfolio</span>
+            <ArrowRight className="w-4 h-4 text-[#7A0D2E]" />
           </Link>
 
           <Link

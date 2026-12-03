@@ -212,6 +212,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/services#portfolio" className="hover:text-[#D4A437] transition-colors font-medium text-[#D4A437]">
+                  Tech Portfolio &amp; Case Studies
+                </Link>
+              </li>
+              <li>
                 <Link href="/services#web-dev" className="hover:text-[#D4A437] transition-colors">
                   Website Development
                 </Link>

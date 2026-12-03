@@ -17,6 +17,7 @@ import {
   Check,
 } from "lucide-react";
 import { TECH_SERVICES_DATA } from "@/lib/database/techServicesData";
+import TechPortfolioSection from "@/components/services/TechPortfolioSection";
 
 export const metadata: Metadata = {
   title: "Technology & Digital Solutions | CRAFTTECH GLOBAL",
@@ -110,8 +111,8 @@ export default function ServicesPage() {
             Empowering businesses with innovative technology, creative digital strategies, and solutions that drive growth.
           </p>
 
-          {/* Dual Action CTAs */}
-          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+          {/* Action CTAs */}
+          <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact?service=General%20Technology%20Consultation#consultation"
               className="w-full sm:w-auto bg-[#7A0D2E] text-white text-xs sm:text-sm font-semibold py-3.5 px-8 rounded-full hover:bg-[#6B0B28] transition-all shadow-lg uppercase tracking-wider flex items-center justify-center gap-2 border border-[#D4A437]/40"
@@ -123,8 +124,15 @@ export default function ServicesPage() {
               href="#services-catalog"
               className="w-full sm:w-auto bg-white/10 text-white text-xs sm:text-sm font-semibold py-3.5 px-8 rounded-full hover:bg-white/20 transition-all border border-[#D4A437]/40 uppercase tracking-wider flex items-center justify-center gap-2"
             >
-              <span>Explore Services Portfolio</span>
+              <span>Explore Services</span>
               <ArrowRight className="w-4 h-4 text-[#D4A437]" />
+            </Link>
+            <Link
+              href="#portfolio"
+              className="w-full sm:w-auto bg-[#D4A437]/15 text-[#D4A437] text-xs sm:text-sm font-semibold py-3.5 px-8 rounded-full hover:bg-[#D4A437] hover:text-[#1A1A1A] transition-all border border-[#D4A437]/60 uppercase tracking-wider flex items-center justify-center gap-2"
+            >
+              <span>View Portfolio</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
 
@@ -285,6 +293,9 @@ export default function ServicesPage() {
           })}
         </div>
       </section>
+
+      {/* 3.5 INTERACTIVE PORTFOLIO & CASE STUDIES */}
+      <TechPortfolioSection />
 
       {/* 4. METHODOLOGY & DELIVERY PROCESS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
