@@ -341,7 +341,7 @@ export default function TechPortfolioSection() {
                   <span>Build Something Similar</span>
                 </Link>
                 <a
-                  href={`https://wa.me/919887005885?text=${encodeURIComponent(
+                  href={`https://wa.me/919653952505?text=${encodeURIComponent(
                     `Hello CRAFTTECH GLOBAL, I saw your "${activeProject.title}" portfolio project and would like to discuss a similar project.`
                   )}`}
                   target="_blank"

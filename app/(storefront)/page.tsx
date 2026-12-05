@@ -16,7 +16,14 @@ import {
 } from "lucide-react";
 import ProductCard from "@/components/products/ProductCard";
 import { dbService } from "@/lib/database/db";
-import TechServicesSection from "@/components/home/TechServicesSection";
+import HeroEditorial from "@/components/home/HeroEditorial";
+import BrandPhilosophySection from "@/components/home/BrandPhilosophySection";
+import TwoDivisionsSection from "@/components/home/TwoDivisionsSection";
+import TechShowcaseSection from "@/components/home/TechShowcaseSection";
+import WovenTransitionSection from "@/components/home/WovenTransitionSection";
+import GlobalVisionSection from "@/components/home/GlobalVisionSection";
+import ProcessSection from "@/components/home/ProcessSection";
+import DualContactSection from "@/components/home/DualContactSection";
 
 export default function HomePage() {
   const products = dbService.getProducts();
@@ -26,13 +33,13 @@ export default function HomePage() {
   const [heroIndex, setHeroIndex] = useState(0);
   const heroSlides = [
     {
-      badge: "HERITAGE • LUXURY • AUTHENTICITY",
-      titlePrefix: "Bringing Traditional Craftsmanship to ",
-      highlight: "Modern Living.",
-      desc: "Explore a thoughtfully curated collection of handcrafted carpets, rugs and home decor, created to bring character and elegance into every space.",
+      badge: "CRAFTSMANSHIP & GLOBAL TRADE • TECHNOLOGY & DIGITAL INNOVATION",
+      titlePrefix: "Where Timeless Craftsmanship Meets ",
+      highlight: "Digital Innovation.",
+      desc: "CraftTech Global operates across two international divisions: handcrafted carpets, rugs, and home decor alongside enterprise website, Shopify, custom software, and AI solutions.",
       image: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1800&q=85",
-      primaryCta: { label: "Explore Collection", href: "/shop" },
-      secondaryCta: { label: "Discover Our Story", href: "/about" },
+      primaryCta: { label: "Explore Our Collections", href: "/shop" },
+      secondaryCta: { label: "Explore Technology Services", href: "/services" },
     },
     {
       badge: "ROYAL HERITAGE • MASTER ARTISANS",
@@ -84,98 +91,32 @@ export default function HomePage() {
   };
 
   return (
-    <div className="space-y-16 sm:space-y-24 pb-16">
-      {/* =========================================================================
-          SECTION 1: HERO BANNER
-      ========================================================================= */}
-      <section className="relative w-full h-[520px] sm:h-[620px] lg:h-[700px] overflow-hidden bg-[#1A1A1A]">
-        {/* Slide Image */}
-        <div className="absolute inset-0">
-          <Image
-            src={heroSlides[heroIndex].image}
-            alt="CRAFTTECH GLOBAL Luxury Hero Banner"
-            fill
-            className="object-cover object-center transition-all duration-700 brightness-[0.78]"
-            priority
-          />
-          {/* Subtle gradient vignette */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent" />
+    <div className="pb-8">
+      {/* SECTION 02: IMMERSIVE EDITORIAL HERO */}
+      <HeroEditorial />
+
+      {/* SECTION 03: BRAND PHILOSOPHY ("Two Worlds. One Vision.") */}
+      <BrandPhilosophySection />
+
+      {/* SECTION 04: TWO BUSINESS DIVISIONS ("The Art of Craft." & "The Power of Innovation.") */}
+      <TwoDivisionsSection />
+
+      {/* SECTION 05: GLOBAL TRADE SHOWCASE ("The Art of Craftsmanship.") */}
+      <div className="space-y-16 sm:space-y-24 py-12 sm:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-3">
+          <span className="text-xs font-semibold tracking-[0.25em] uppercase text-[#7A0F2E]">
+            Global Trade Showcase
+          </span>
+          <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#1A1A1A]">
+            The Art of Craftsmanship.
+          </h2>
+          <p className="font-sans text-xs sm:text-sm text-neutral-600 max-w-2xl mx-auto">
+            Curated handmade rugs, carpets, artisanal handicrafts, and luxury home décor—crafted for international spaces and global trade.
+          </p>
         </div>
-
-        {/* Content Container */}
-        <div className="relative max-w-7xl mx-auto h-full px-4 sm:px-6 flex flex-col justify-center">
-          <div className="max-w-2xl text-white space-y-4 sm:space-y-6">
-            <span className="inline-block text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A437] uppercase">
-              {heroSlides[heroIndex].badge}
-            </span>
-
-            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-wide">
-              {heroSlides[heroIndex].titlePrefix}
-              <span className="italic text-[#D4A437]">{heroSlides[heroIndex].highlight}</span>
-            </h1>
-
-            <p className="font-sans text-xs sm:text-base text-[#F7F0E6]/90 leading-relaxed font-normal max-w-xl">
-              {heroSlides[heroIndex].desc}
-            </p>
-
-            {/* CTAs */}
-            <div className="pt-2 flex flex-wrap items-center gap-4">
-              <Link
-                href={heroSlides[heroIndex].primaryCta.href}
-                className="bg-[#7A0D2E] text-white px-7 py-3 rounded-full font-sans text-xs sm:text-sm font-semibold flex items-center gap-2 hover:bg-[#6B0B28] transition-all shadow-lg active:scale-95 border border-[#7A0D2E]"
-              >
-                <span>{heroSlides[heroIndex].primaryCta.label}</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-
-              <Link
-                href={heroSlides[heroIndex].secondaryCta.href}
-                className="bg-transparent text-[#F7F0E6] px-7 py-3 rounded-full font-sans text-xs sm:text-sm font-semibold hover:bg-white/10 hover:text-white transition-all border border-[#D4A437]/70"
-              >
-                {heroSlides[heroIndex].secondaryCta.label}
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        {/* Slide Controls: Previous & Next */}
-        <button
-          onClick={() =>
-            setHeroIndex((prev) => (prev === 0 ? heroSlides.length - 1 : prev - 1))
-          }
-          className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white flex items-center justify-center border border-white/20 transition-all backdrop-blur-xs"
-          aria-label="Previous slide"
-        >
-          <ChevronLeft className="w-5 h-5" />
-        </button>
-
-        <button
-          onClick={() =>
-            setHeroIndex((prev) => (prev === heroSlides.length - 1 ? 0 : prev + 1))
-          }
-          className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white flex items-center justify-center border border-white/20 transition-all backdrop-blur-xs"
-          aria-label="Next slide"
-        >
-          <ChevronRight className="w-5 h-5" />
-        </button>
-
-        {/* Slide Dots Indicator */}
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center space-x-2.5">
-          {heroSlides.map((_, i) => (
-            <button
-              key={i}
-              onClick={() => setHeroIndex(i)}
-              className={`transition-all duration-300 rounded-full ${
-                heroIndex === i ? "w-7 h-2 bg-[#D4A437]" : "w-2 h-2 bg-white/50"
-              }`}
-              aria-label={`Go to slide ${i + 1}`}
-            />
-          ))}
-        </div>
-      </section>
 
       {/* =========================================================================
-          SECTION 2: SHOP BY CATEGORY (3 Cards)
+          SECTION 3: SHOP BY CATEGORY (3 Cards)
       ========================================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center space-y-2 mb-10">
@@ -407,6 +348,18 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* SECTION 06: TECHNOLOGY SHOWCASE ("Building What's Next.") */}
+      <TechShowcaseSection />
+
+      {/* SECTION 07: SIGNATURE BRAND TRANSITION */}
+      <WovenTransitionSection />
+
+      {/* SECTION 08: GLOBAL VISION ("Rooted in India. Designed for the World.") */}
+      <GlobalVisionSection />
+
+      {/* SECTION 09: HOW WE WORK */}
+      <ProcessSection />
+
       {/* =========================================================================
           SECTION 5: NEW ARRIVALS
       ========================================================================= */}
@@ -524,11 +477,10 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      </div>
 
-      {/* =========================================================================
-          SECTION 8: TECHNOLOGY & DIGITAL SOLUTIONS
-      ========================================================================= */}
-      <TechServicesSection />
+      {/* SECTION 10: CONTACT ("Let's Create Something Meaningful.") */}
+      <DualContactSection />
     </div>
   );
 }

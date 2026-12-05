@@ -67,7 +67,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/919887005885?text=Hello%20CRAFTTECH%20GLOBAL,%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20services."
+                href="https://wa.me/919653952505?text=Hello%20CRAFTTECH%20GLOBAL,%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20services."
                 target="_blank"
                 rel="noreferrer"
                 className="w-8 h-8 rounded-full border border-[#D4A437]/40 flex items-center justify-center hover:bg-[#25D366] hover:text-white hover:border-[#25D366] transition-all"
@@ -104,8 +104,8 @@ export default function Footer() {
               <div className="text-[11px] text-[#F7F0E6]/90 pl-6.5 space-y-1">
                 <p>
                   <span className="text-[#D4A437] font-semibold">Phone & WhatsApp: </span>
-                  <a href="https://wa.me/919887005885" target="_blank" rel="noreferrer" className="hover:text-[#D4A437] underline">
-                    +91 98870 05885
+                  <a href="https://wa.me/919653952505" target="_blank" rel="noreferrer" className="hover:text-[#D4A437] underline">
+                    +91 9653952505
                   </a>
                 </p>
                 <p>
@@ -207,7 +207,7 @@ export default function Footer() {
             <ul className="space-y-2 text-xs text-[#F7F0E6]/80">
               <li>
                 <Link href="/services" className="hover:text-[#D4A437] transition-colors font-medium text-white flex items-center gap-1">
-                  <span>All Tech Services</span>
+                  <span>Technology Services</span>
                   <span>→</span>
                 </Link>
               </li>
