@@ -3,7 +3,7 @@
 import React from "react";
 
 export default function WhatsAppFloatingButton() {
-  const phoneNumber = "919887005885";
+  const phoneNumber = "919653952505";
   const defaultMessage = encodeURIComponent(
     "Hello CRAFTTECH GLOBAL, I would like to inquire about your products and services."
   );
@@ -24,7 +24,7 @@ export default function WhatsAppFloatingButton() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Direct WhatsApp Chat: +91 98870 05885"
+        aria-label="Direct WhatsApp Chat: +91 9653952505"
         className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:shadow-[0_0_24px_rgba(37,211,102,0.7)] transition-all duration-300 relative focus:outline-none focus:ring-2 focus:ring-[#25D366] focus:ring-offset-2"
       >
         {/* Subtle Pulse Ring */}

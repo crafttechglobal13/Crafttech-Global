@@ -502,16 +502,35 @@ export default function Header() {
               href="/services"
               className={`font-medium tracking-wide transition-colors relative py-1 ${
                 pathname === "/services"
-                  ? "text-[#7A0D2E] font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#7A0D2E]"
-                  : "hover:text-[#7A0D2E]"
+                  ? "text-[#7A0F2E] font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#7A0F2E]"
+                  : "hover:text-[#7A0F2E]"
               }`}
             >
-              Services
+              Technology
+            </Link>
+
+            <Link
+              href="/contact"
+              className={`font-medium tracking-wide transition-colors relative py-1 ${
+                pathname === "/contact"
+                  ? "text-[#7A0F2E] font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#7A0F2E]"
+                  : "hover:text-[#7A0F2E]"
+              }`}
+            >
+              Contact
             </Link>
           </nav>
 
           {/* Right Actions: Search, Account, Wishlist, Cart */}
           <div className="flex items-center space-x-3 sm:space-x-4">
+            {/* Prominent Start a Conversation CTA */}
+            <Link
+              href="/contact#consultation"
+              className="hidden xl:inline-flex items-center gap-1.5 bg-[#7A0F2E] hover:bg-[#5E0B23] text-white text-xs font-semibold px-4 py-2 rounded-full border border-[#D4AF37]/50 transition-all shadow-xs whitespace-nowrap"
+            >
+              <span>Start a Conversation</span>
+            </Link>
+
             {/* Search Trigger */}
             <button
               onClick={() => setIsSearchOpen(!isSearchOpen)}
@@ -639,7 +658,7 @@ export default function Header() {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="block text-[#1A1A1A] font-medium py-1.5 border-b border-black/5 hover:text-[#7A0D2E]"
               >
-                Services
+                Technology Services
               </Link>
 
               <div className="border-b border-black/5 pb-2">
